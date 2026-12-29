@@ -1,5 +1,5 @@
 {
-    "version": "0.5.1",
+    "version": "0.5.2",
     "description": "Automatic language-agnostic subtitle synchronization tool",
     "homepage": "https://github.com/louisdibiasi/rustcue",
     "license": "GPL-3.0-or-later",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/louisdibiasi/rustcue/releases/download/v0.5.1/rustcue-v0.5.1-x86_64-pc-windows-msvc.zip",
-            "hash": "a5d62ea16ee8abc8ca6aa2b7dfebefa182783bfbc698f52a4a3345ac8eca8e8c"
+            "url": "https://github.com/louisdibiasi/rustcue/releases/download/v0.5.2/rustcue-v0.5.2-x86_64-pc-windows-msvc.zip",
+            "hash": "8dc95e7ee53ab19a807eea51e60b22df93babea354889f45bc4d6784ebea0d86"
         }
     },
     "bin": "rustcue.exe",
